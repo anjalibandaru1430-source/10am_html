@@ -1,0 +1,15 @@
+<html>
+    <head>
+        <title>Traffic Data Validation</title>
+    </head>
+</html>
+<body>
+    <h2>Traffic Data Validation</h2>
+    <form action="/fine">
+        username:&nbsp;&nbsp;<input type="text" required minlength="5" maxlength="8"/><br><br>
+        mobile:&nbsp;&nbsp;<input type="text" required pattern="[6-9][0-9]{9}"/><br><br>
+        vehicle no:&nbsp;&nbsp;<input type="text" required pattern="^KA\S[\d]{2}\S[\w]{2}\S[\d]{4}"/><br><br>
+        <input type="submit" value="fine details"/>
+    </form>
+</body>
+</html>
